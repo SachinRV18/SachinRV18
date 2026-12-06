@@ -1,9 +1,8 @@
-<h1 align="center">Hi 👋 I'm Sachin R V</h1>
-<h3 align="center">Software Developer · Data Engineer · Bengaluru, India</h3>
+<p align="center"><img src="./assets/header.svg" alt="Sachin R V, Developer and Data Engineer" width="100%"></p>
 
 <p align="center">
   I build <b>serverless apps on AWS</b>, <b>data pipelines on Azure and Microsoft Fabric</b>, and <b>AI-ready solutions</b>.<br>
-  About 3 years of turning messy business problems into reliable, scalable systems.
+  About 3 years of turning messy business problems into reliable, scalable systems. Based in Bengaluru, India.
 </p>
 
 <p align="center">
@@ -17,10 +16,7 @@
 
 ### 🔭 What I do
 
-- ☁️ **Serverless on AWS:** Lambda, API Gateway, Cognito, S3, DynamoDB, CloudFormation
-- 🏗️ **Data engineering:** Microsoft Fabric, Azure Data Factory, PySpark, Delta Lake, SQL
-- 📊 **Analytics:** Power BI, DAX, semantic models
-- 🤖 **AI:** exploring generative AI and LLM APIs, and building data pipelines to support them
+<p align="center"><img src="./assets/cards.svg" alt="What I do: serverless on AWS, data engineering, analytics and AI" width="100%"></p>
 
 ### 🛠️ Tech I work with
 
