@@ -70,8 +70,4 @@ Public repos worth a look:
 I'm open to **Software Developer** and **Data Engineer** roles. Reach me at
 <a href="mailto:sachinrv1999@gmail.com" target="_blank" rel="noopener noreferrer">sachinrv1999@gmail.com</a>
 or on
-<a href="https://www.linkedin.com/in/sachinrv" target="_blank" rel="noopener noreferrer">LinkedIn</a>.
-
-<p align="center">
-  <img src="https://img.shields.io/github/followers/SachinRV18?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" alt="GitHub followers">
-</p>
+<a href="https://www.linkedin.com/in/sachinrv/" target="_blank" rel="noopener noreferrer">LinkedIn</a>.
