@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/header.svg" alt="Sachin R V, Developer and Data Engineer" width="100%"></p>
+<p align="center"><img src="./header.svg" alt="Sachin R V, Developer and Data Engineer" width="100%"></p>
 
 <p align="center">
   I build <b>serverless apps on AWS</b>, <b>data pipelines on Azure and Microsoft Fabric</b>, and <b>AI-ready solutions</b>.<br>
@@ -16,7 +16,7 @@
 
 ### 🔭 What I do
 
-<p align="center"><img src="./assets/cards.svg" alt="What I do: serverless on AWS, data engineering, analytics and AI" width="100%"></p>
+<p align="center"><img src="./cards.svg" alt="What I do: serverless on AWS, data engineering, analytics and AI" width="100%"></p>
 
 ### 🛠️ Tech I work with
 
